@@ -1,35 +1,35 @@
 1. Problem Statement
-The SME struggles with manual order and inventory management. A Telegram bot is preferred because it integrates with a familiar platform, requires no downloads, and automates workflows with minimal resources.
+The 15-minute cafe line exceeds the 10-minute passing period, causing students to miss class or the cafe to lose sales.   
 
-2. Project Objectives (SMART)
-Specific: Create a Smart-Stock Telegram Assistant for automated workflows.
+2. Main Objective (SMART)
+Develop and deploy a mobile MVP by Week 10 to allow students to pre-order from a set menu, reducing wait time to under 3 minutes.   
 
-Measurable: Successfully link bot interactions to a Google Sheet backend.
+3. IN-SCOPE Features
+Digital menu display.   
 
-Achievable: Completion within 6 weeks using an established tech stack.
+"Order Now" button.   
 
-Relevant: Supports the Software Project Development course and SME stock needs.
+Admin dashboard for baristas.   
 
-Time-bound: Final completion by Week 12.
+Order status notification.   
 
-3. Scope Boundaries
-In-Scope (Features we WILL build)
-Inventory Assistant: A Telegram interface for stock management.
+4. OUT-OF-SCOPE Features
+In-app financial transactions.   
 
-Data Integration: Linking bot logic to Google Sheets for stock tracking.
+Custom drink modifications (syrups/extra shots).   
 
-Order Workflow: Automated messaging for stock inquiries and orders.
+Loyalty point integration.   
 
-Out-of-Scope (Features we will NOT build)
-Direct Payments: No automated banking or KHQR API integration.
+5. Key Milestones
+Scope Approval (Wk 2).   
 
-Native Apps: No standalone iOS or Android mobile applications.
+UI Prototype (Wk 4).   
 
-Advanced AI: No complex natural language processing.
+Database Sync (Wk 6).   
 
-4. Technical Constraints
-Budget: Less than $0.
+Live Testing (Wk 8).   
 
-Platform: Telegram Bot API.
+Handover (Wk 10).   
 
-Stack: Node.js with Google Sheets for data persistence.
+6. Resource Requirements
+Personnel: 2 Devs, 1 UX, 2 Beta Testers. Tools: Glide/Flutter, personal smartphones.
