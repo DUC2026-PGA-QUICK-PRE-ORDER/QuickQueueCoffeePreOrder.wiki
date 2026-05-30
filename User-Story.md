@@ -1,7 +1,7 @@
 # Software Requirements Specification (SRS)
 **Project Name:** Quick Queue Coffee Pre-Order  
-**Date:** May 23, 2026[cite: 1]  
-**Document Version:** v1.0[cite: 1]  
+**Date:** May 23, 2026
+**Document Version:** v1.0
 
 ---
 
