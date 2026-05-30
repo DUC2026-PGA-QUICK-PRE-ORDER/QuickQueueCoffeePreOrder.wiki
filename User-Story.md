@@ -9,7 +9,8 @@
 This section defines the core user groups identified during the discovery phase.
 
 ### 1.1 Persona: Seller (Front-line Shop Staff)
-* **Description:** Daily operational staff responsible for managing storefront sales, tracking stock balances, and reporting operational data[cite: 1].
+* **Description:** Daily operational staff responsible for managing storefront sales, tracking stock balances, and reporting operational data
+.
 * **Key Attributes:** Tech-savvy, inventory-focused, mobile-reliant (via Telegram), efficiency-driven.
 * **Interview Cohort:**
   * **User A:** "Yes, brother! Regarding the website I used from your team, it is very convenient because everyday I need to update inventory data for the manager, but I used to have to make sheets or Excel files for him daily. After using your website, I just input the data and with one click, the data automatically reaches the manager. I don't need to manually inform him of my updates anymore. For my recommendation, since the website currently only has product names and types, I want a way for us as staff to add stock or input new items ourselves. This is because customers bring in a lot of new arrivals, but we haven't updated them in the stock yet. So, can I have the right to input items for the manager to review and update later?"
