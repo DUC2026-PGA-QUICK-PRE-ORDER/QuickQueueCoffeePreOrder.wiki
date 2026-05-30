@@ -63,6 +63,6 @@ This section translates user needs into high-level features, structured by user 
 
 
 * [ ] **Map features to technical sprint tasks:** Convert `REQ-S01` through `REQ-M03` into individual backend and frontend developer sub-tasks.
-* [ ] **Create UI/UX wireframes for high-priority features:** Mock up interfaces for the draft inventory submission screen (`REQ-S01`) and the central manager dashboard (`REQ-M01`)[cite: 1].
-* [ ] **Validate requirements layout with engineering team:** Initiate technical scope analysis regarding Telegram Bot API integration and automated Google Sheets API webhooks[cite: 1].
+* [ ] **Create UI/UX wireframes for high-priority features:** Mock up interfaces for the draft inventory submission screen (`REQ-S01`) and the central manager dashboard (`REQ-M01`).
+* [ ] **Validate requirements layout with engineering team:** Initiate technical scope analysis regarding Telegram Bot API integration and automated Google Sheets API webhooks.
 * [ ] **Resolve project nomenclature conflict:** Coordinate with stakeholders to resolve the discrepancy between the project name ("Quick Queue Coffee Pre-Order") and the true B2B Retail Inventory/P&L management system requirements uncovered in user interviews.
