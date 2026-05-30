@@ -1,10 +1,10 @@
 # Database Structure
 
 ## Entities and Relationships
-* **users Table:** Holds system accounts. A user can create many reports. A user with a manager/admin role can be assigned to many reports.
-* **products Table:** Holds the items being reported. A product can appear on many reports.
-* **reports Table:** The central table connecting the user, the product, and the assigned manager, along with statuses and timestamps.
-* **attachments Table:** Holds media uploads. A report can have multiple file attachments.
+* **Users Table:** Holds system accounts. A user can create many reports. A user with a manager/admin role can be assigned to many reports.
+* **Products Table:** Holds the items being reported. A product can appear on many reports.
+* **Reports Table:** The central table connecting the user, the product, and the assigned manager, along with statuses and timestamps.
+* **Attachments Table:** Holds media uploads. A report can have multiple file attachments.
 
 ---
 
