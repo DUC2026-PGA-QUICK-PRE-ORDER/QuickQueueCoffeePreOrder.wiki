@@ -17,7 +17,7 @@ This section defines the core user groups identified during the discovery phase.
   * **User C:** "Yes, brother! Your website is good already, but what I want to adjust is regarding the Telegram bot. I admit the Telegram bot is very popular and convenient to use, but what I want you to add is an option for our daily or monthly sales data to automatically sync to Google Sheets or another database. This way, all data can be auto-summarized into monthly or yearly reports directly, brother."
 
 ### 1.2 Persona: Manager
-* **Description:** Manages multi-branch products, oversees stock inflows/outflows, approves new product listings, and monitors total consolidated performance[cite: 1].
+* **Description:** Manages multi-branch products, oversees stock inflows/outflows, approves new product listings, and monitors total consolidated performance.
 * **Key Attributes:** Multi-site oversight, mobile-first, convenience-driven, data-driven decision-making.
 * **Interview Cohort:**
   * **User A:** "For me as a manager supervising all three branches, your website is already great. We can track stock data to know whether items are out of stock or still available, and we can see the daily or monthly income and expense data for each individual shop."
