@@ -50,3 +50,73 @@ CREATE TABLE attachments (
     uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (report_id) REFERENCES reports(id) ON DELETE CASCADE
 );
+========================================================================
+                      RELATIONAL REPORTING SYSTEM ER FLOW
+========================================================================
+
+  [ USERS ] (Reporters)
+     │
+     └── ( 1 ) ─── Submits ─── ( N ) ──┐
+                                       │
+  [ PRODUCTS ]                         ▼
+     │                             [ REPORTS ] ─── ( 1 ) ── Has ── ( N ) ──► [ ATTACHMENTS ]
+     └── ( 1 ) ── Targeted By ─ ( N ) ───▲
+                                       │
+  [ USERS ] (Managers)                 │
+     │                                 │
+     └── ( 1 ) ── Assigned To ─ ( N ) ──┘
+
+========================================================================
+                      DETAILED CARDINALITY & FIELDS
+========================================================================
+
+ ┌────────────────────────┐              ┌────────────────────────┐
+ │        USERS           │              │        PRODUCTS        │
+ ├────────────────────────┤              ├────────────────────────┤
+ │ PK │ id                │              │ PK │ id                │
+ │    │ name              │              │ UK │ sku               │
+ │ UK │ email             │              │    │ product_name      │
+ │    │ password          │              │    │ created_at        │
+ │    │ role (Enum)       │              └────────────────────────┘
+ │    │ created_at        │                           │
+ └────────────────────────┘                           │
+     │ (Reporters)    │ (Managers)                    │ (1)
+     │                │                               │
+     │ (1)            │ (1)                           │ (N)
+     │                │                               ▼
+     │ (N)            │ (N)              ┌────────────────────────┐
+     ▼                └─────────────────►│        REPORTS         │
+                                         ├────────────────────────┤
+                                         │ PK │ id                │
+                                         │ FK │ user_id           │ (Cascade)
+                                         │ FK │ product_id        │ (Set Null)
+                                         │ FK │ assigned_mgr_id   │ (Set Null)
+                                         │    │ title             │
+                                         │    │ description       │
+                                         │    │ status (Enum)     │
+                                         │    │ created_at        │
+                                         │    │ updated_at        │
+                                         │    │ resolved_at       │
+                                         └────────────────────────┘
+                                                      │
+                                                      │ (1)
+                                                      │
+                                                      │ (N)
+                                                      ▼
+                                         ┌────────────────────────┐
+                                         │      ATTACHMENTS       │
+                                         ├────────────────────────┤
+                                         │ PK │ id                │
+                                         │ FK │ report_id         │ (Cascade)
+                                         │    │ file_path         │
+                                         │    │ uploaded_at       │
+                                         └────────────────────────┘
+
+========================================================================
+                     DATA INTEGRITY RULES (FOR REFERENCE)
+========================================================================
+ * Delete User (Reporter)   --> Cascades (Deletes all their reports)
+ * Delete User (Manager)    --> Sets assigned_manager_id to NULL
+ * Delete Product           --> Sets product_id to NULL
+ * Delete Report            --> Cascades (Deletes all associated attachments)
+========================================================================
