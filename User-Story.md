@@ -40,7 +40,7 @@ This section defines the core user groups identified during the discovery phase.
 ---
 
 ## 3. Functional Feature Summary
-This section translates user needs into high-level features, structured by user role[cite: 1].
+This section translates user needs into high-level features, structured by user role.
 
 ### 3.1 Seller Features
 
