@@ -14,7 +14,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
 | NETHNIB Sovannarath | Project Manager | Planning, Wiki, and Issues |
-|SOEUM Somanika | UI/UX Designer | User Interface Design and Wireframing |
-| THENG Thona | Lead Developer | Bot Logic and API Integration |
-| UON Phallin | QA / Tester | Bug Hunting and User Feedback  |
-| THAN Sina | Technical Writer | Documentation and User Manuals |
+| THENG Thona | Developer | Bot Logic and API Integration |
+| UON Phallin | Developer | User intergrate with manager|
+|SOEUM Somanika | QA / Tester | Bug Hunting and User Feedback  |
+| THAN Sina | QA / Tester | Q&A and Documnetationer  |
