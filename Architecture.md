@@ -50,6 +50,9 @@ CREATE TABLE attachments (
     uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (report_id) REFERENCES reports(id) ON DELETE CASCADE
 );
+```
+---
+```sql
 ========================================================================
                       RELATIONAL REPORTING SYSTEM ER FLOW
 ========================================================================
