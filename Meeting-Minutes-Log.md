@@ -98,3 +98,30 @@ NETHNIB Sovannarath to link the first 3 Issues to the Project Board.
 * Low-stock notification system operational.
 * Integration testing completed with minor issues identified.
 * Documentation and Wiki updated to reflect development progress.
+Week 9: June 6, 2026
+
+Attending: NETHNIB Sovannarath, SOEUM Somanika, THENG Thona, UON Phallin, THAN Sina
+
+Status: Technical Checkpoint & Milestone Review
+
+Meeting Duration: 2 Hours (Lab Session)
+
+Decisions Made:
+1. Successfully passed the Week 9 Milestone Technical Checkpoint with instructor verification.
+2. Verified strict separation of concerns in the codebase: kept chat message handling contained within /src/handlers and migrated core business calculations and network requests into /src/services.
+3. Implemented and demonstrated live, asynchronous third-party API integration within the Telegram Assistant to fetch and process dynamic data in real time.
+4. Integrated robust global exception handling to catch network failures and invalid parameters gracefully, ensuring the bot notifies users of errors without crashing the main Node.js process.
+5. Synced and updated the GitHub Project Board to reflect Sprint 4 progress, ensuring all core integration tasks are actively tracked and assigned.
+
+Action Items:
+* NETHNIB Sovannarath - Ensure the Project Board remains updated for the next Sprint cycle and link new milestone deliverables to the Wiki.
+* THENG Thona - Maintain and optimize the /src/services layer for upcoming feature sets.
+* UON Phallin - Develop further user-facing commands within /src/handlers utilizing the new service architecture.
+* SOEUM Somanika - Design edge-case testing scenarios specifically aimed at simulating API downtime and timeout thresholds.
+* THAN Sina - Update the technical documentation to map out the current /src` architecture and log exception-handling protocols.
+
+Progress Update:
+* Architectural refactoring completed (/src/handlers and /src/services successfully separated).
+* Live third-party API integration fully functional and verified.
+* Graceful error handling and crash-prevention mechanisms implemented.
+* GitHub Project Board aligned with active Sprint 4 columns and developer assignments.
